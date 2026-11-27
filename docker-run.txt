@@ -1,0 +1,1 @@
+docker run --name postgres -e POSTGRES_USER=SEW -e POSTGRES_PASSWORD=SEW -p 5432:5432 -v C:\docker\postgres-data:/var/lib/postgresql -d postgres:latest
